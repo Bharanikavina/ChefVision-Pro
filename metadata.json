@@ -1,0 +1,8 @@
+{
+  "name": "Copy of ChefVision Pro AI",
+  "description": "A multimodal culinary assistant powered by Gemini 3 Pro. Features recipe generation, ingredient recognition, cooking stage analysis, and AI video/image generation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

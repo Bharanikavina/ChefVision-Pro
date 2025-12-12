@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChefVision Pro AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              chef: {
+                50: '#fff8f1',
+                100: '#ffefdb',
+                200: '#ffdcb5',
+                300: '#ffc385',
+                400: '#ff9f4d',
+                500: '#ff7b1a', // Primary Brand Color
+                600: '#f05b06',
+                700: '#c74205',
+                800: '#9e330a',
+                900: '#7f2d0e',
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'system-ui', 'sans-serif'],
+              serif: ['Merriweather', 'serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@300;400;700&display=swap');
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #fff8f1;
+      }
+      .markdown-body h1 { font-size: 1.5rem; font-weight: 700; margin-bottom: 0.5rem; color: #9e330a; border-bottom: 2px solid #ffdcb5; padding-bottom: 0.25rem; }
+      .markdown-body h2 { font-size: 1.25rem; font-weight: 600; margin-bottom: 0.5rem; margin-top: 1.25rem; color: #c74205; }
+      .markdown-body h3 { 
+        font-size: 1.1rem; 
+        font-weight: 700; 
+        margin-bottom: 0.75rem; 
+        margin-top: 1.5rem; 
+        color: #f05b06; 
+        text-transform: uppercase; 
+        letter-spacing: 0.05em; 
+        border-left: 4px solid #f05b06;
+        padding-left: 0.5rem;
+      }
+      .markdown-body ul { list-style-type: disc; padding-left: 1.5rem; margin-bottom: 0.75rem; }
+      .markdown-body ol { list-style-type: decimal; padding-left: 1.5rem; margin-bottom: 0.75rem; }
+      .markdown-body p { margin-bottom: 0.75rem; line-height: 1.6; color: #374151; }
+      .markdown-body strong { color: #7f2d0e; font-weight: 700; }
+      .markdown-body blockquote { 
+        border-left: 4px solid #10b981; 
+        background-color: #ecfdf5;
+        padding: 0.75rem 1rem; 
+        font-style: italic; 
+        color: #065f46; 
+        margin: 1rem 0; 
+        border-radius: 0 0.5rem 0.5rem 0;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "uuid": "https://esm.sh/uuid@^13.0.0",
+    "react-markdown": "https://esm.sh/react-markdown@^10.1.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.33.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
